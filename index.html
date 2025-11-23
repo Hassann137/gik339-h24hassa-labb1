@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GIK339 – Labb 1</title>
+</head>
+<body>
+  <h1>GIK339 – Labb 1</h1>
+  <p>JavaScript intro, variabler och funktioner</p>
+
+  <!-- Reflektion uppgift 1
+    1) Betydelsen av <script>-taggens placering:
+       Placeringen av <script>-taggen påverkar när JavaScript körs. 
+        Ligger scriptet i <head> kan det köras innan sidan hunnit ladda klart,
+         vilket kan orsaka fel om koden använder element som ännu inte finns. 
+         Placerar man scriptet längst ned i <body> är hela HTML:en laddad först, vilket gör att koden fungerar mer förutsägbart.
+
+
+    2) Hur attributet defer fungerar:
+       defer gör att JavaScript-filen laddas i bakgrunden men inte körs förrän hela HTML-dokumentet är färdigläst. 
+       Det gör att sidan kan renderas direkt utan att blockeras av scriptet, 
+       samtidigt som koden fortfarande körs i rätt ordning efter att strukturen på sidan är klar.
+
+  -->
+
+  <script src="script.js"></script>
+</body>
+</html>
